@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "topicId": "travel",
+  "_note": "situations 배열에 상황을 계속 추가하면 됩니다. expressions 형식은 curriculum.json 과 동일합니다.",
+  "situations": [
+    {
+      "id": "airport",
+      "name": "공항·입국심사",
+      "expressions": [
+        {
+          "id": "t-air-01",
+          "en": "I'm here on vacation.",
+          "ko": "휴가로 왔어요.",
+          "chunks": [
+            { "en": "I'm here", "ko": "왔어요" },
+            { "en": "on vacation", "ko": "휴가로" }
+          ],
+          "koOrder": [1, 0],
+          "principleId": "prep-after",
+          "note": "입국심사에서 가장 많이 듣는 질문의 답이에요. 통째로 외워두세요."
+        },
+        {
+          "id": "t-air-02",
+          "en": "I'll stay for five days.",
+          "ko": "5일 동안 머물 거예요.",
+          "chunks": [
+            { "en": "I'll stay", "ko": "머물 거예요" },
+            { "en": "for five days", "ko": "5일 동안" }
+          ],
+          "koOrder": [1, 0],
+          "principleId": "prep-after"
+        },
+        {
+          "id": "t-air-03",
+          "en": "Where can I get my luggage?",
+          "ko": "짐은 어디서 찾나요?",
+          "chunks": [
+            { "en": "Where", "ko": "어디서" },
+            { "en": "can I get", "ko": "찾나요" },
+            { "en": "my luggage", "ko": "제 짐을" }
+          ],
+          "koOrder": [2, 0, 1],
+          "principleId": "wh-front"
+        }
+      ],
+      "vocab": [
+        { "id": "tv-air-01", "w": "luggage", "pos": "명사", "ko": "짐, 수하물", "ex": "My luggage is missing.", "exKo": "제 짐이 없어졌어요." },
+        { "id": "tv-air-02", "w": "vacation", "pos": "명사", "ko": "휴가", "ex": "I'm on vacation.", "exKo": "휴가 중이에요." },
+        { "id": "tv-air-03", "w": "stay", "pos": "동사", "ko": "머물다", "ex": "I'll stay here.", "exKo": "여기 머물게요." }
+      ]
+    },
+    {
+      "id": "hotel",
+      "name": "호텔 체크인",
+      "expressions": [
+        {
+          "id": "t-hot-01",
+          "en": "I have a reservation.",
+          "ko": "예약했어요.",
+          "chunks": [
+            { "en": "I have", "ko": "했어요" },
+            { "en": "a reservation", "ko": "예약을" }
+          ],
+          "koOrder": [1, 0],
+          "principleId": "svo"
+        },
+        {
+          "id": "t-hot-02",
+          "en": "What time is checkout?",
+          "ko": "체크아웃 몇 시예요?",
+          "chunks": [
+            { "en": "What time", "ko": "몇 시" },
+            { "en": "is checkout", "ko": "체크아웃" }
+          ],
+          "koOrder": [1, 0],
+          "principleId": "wh-front"
+        },
+        {
+          "id": "t-hot-03",
+          "en": "Could you keep my bags?",
+          "ko": "가방 좀 맡아주시겠어요?",
+          "chunks": [
+            { "en": "Could you keep", "ko": "맡아주시겠어요" },
+            { "en": "my bags", "ko": "제 가방을" }
+          ],
+          "koOrder": [1, 0],
+          "principleId": "inversion",
+          "note": "Could you 로 시작하면 정중한 부탁이 돼요."
+        }
+      ],
+      "vocab": [
+        { "id": "tv-hot-01", "w": "reservation", "pos": "명사", "ko": "예약", "ex": "I made a reservation.", "exKo": "예약했어요." },
+        { "id": "tv-hot-02", "w": "checkout", "pos": "명사", "ko": "퇴실", "ex": "Checkout is at 11.", "exKo": "체크아웃은 11시예요." },
+        { "id": "tv-hot-03", "w": "keep", "pos": "동사", "ko": "보관하다", "ex": "Please keep this.", "exKo": "이것 좀 보관해 주세요." }
+      ]
+    }
+  ]
+}

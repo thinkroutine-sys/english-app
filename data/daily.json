@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "topicId": "daily",
+  "_note": "situations 배열에 상황을 계속 추가하면 됩니다. 형식은 travel.json 과 동일합니다.",
+  "situations": [
+    {
+      "id": "smalltalk",
+      "name": "가볍게 말 걸기",
+      "expressions": [
+        {
+          "id": "d-sm-01",
+          "en": "How was your weekend?",
+          "ko": "주말 어땠어요?",
+          "chunks": [
+            { "en": "How was", "ko": "어땠어요" },
+            { "en": "your weekend", "ko": "주말은" }
+          ],
+          "koOrder": [1, 0],
+          "principleId": "wh-front"
+        },
+        {
+          "id": "d-sm-02",
+          "en": "I'm just grabbing a coffee.",
+          "ko": "커피 좀 사러 왔어요.",
+          "chunks": [
+            { "en": "I'm just grabbing", "ko": "사러 왔어요" },
+            { "en": "a coffee", "ko": "커피 좀" }
+          ],
+          "koOrder": [1, 0],
+          "principleId": "svo",
+          "note": "grab 은 '잡다'지만 일상에선 '간단히 사다·먹다'로 훨씬 많이 써요."
+        },
+        {
+          "id": "d-sm-03",
+          "en": "Let me know if you need help.",
+          "ko": "도움 필요하면 알려주세요.",
+          "chunks": [
+            { "en": "Let me know", "ko": "알려주세요" },
+            { "en": "if you need help", "ko": "도움 필요하면" }
+          ],
+          "koOrder": [1, 0],
+          "principleId": "causative"
+        }
+      ],
+      "vocab": [
+        { "id": "dv-sm-01", "w": "weekend", "pos": "명사", "ko": "주말", "ex": "Have a good weekend.", "exKo": "좋은 주말 보내세요." },
+        { "id": "dv-sm-02", "w": "grab", "pos": "동사", "ko": "간단히 사다·먹다", "ex": "Let's grab lunch.", "exKo": "점심 간단히 먹어요." },
+        { "id": "dv-sm-03", "w": "need", "pos": "동사", "ko": "필요하다", "ex": "I need more time.", "exKo": "시간이 더 필요해요." }
+      ]
+    }
+  ]
+}
