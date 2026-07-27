@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "_schema": {
+    "day": "curriculum.json 의 day 와 짝을 이룹니다",
+    "words": [
+      {
+        "id": "v{일차}-{순번}",
+        "w": "단어",
+        "pos": "품사 (명사/동사/형용사/전치사/부사)",
+        "ko": "뜻",
+        "ex": "예문",
+        "exKo": "예문 뜻"
+      }
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "words": [
+        { "id": "v1-01", "w": "meet", "pos": "동사", "ko": "만나다", "ex": "Let's meet tomorrow.", "exKo": "내일 만나요." },
+        { "id": "v1-02", "w": "name", "pos": "명사", "ko": "이름", "ex": "What's your name?", "exKo": "이름이 뭐예요?" },
+        { "id": "v1-03", "w": "today", "pos": "부사", "ko": "오늘", "ex": "I'm busy today.", "exKo": "오늘은 바빠요." },
+        { "id": "v1-04", "w": "from", "pos": "전치사", "ko": "~에서부터", "ex": "She is from Japan.", "exKo": "그녀는 일본에서 왔어요." },
+        { "id": "v1-05", "w": "nice", "pos": "형용사", "ko": "좋은, 반가운", "ex": "That's a nice bag.", "exKo": "가방이 예쁘네요." },
+        { "id": "v1-06", "w": "friend", "pos": "명사", "ko": "친구", "ex": "He is my friend.", "exKo": "그는 제 친구예요." }
+      ]
+    },
+    {
+      "day": 2,
+      "words": [
+        { "id": "v2-01", "w": "order", "pos": "동사·명사", "ko": "주문하다, 주문", "ex": "I'd like to order.", "exKo": "주문할게요." },
+        { "id": "v2-02", "w": "menu", "pos": "명사", "ko": "메뉴", "ex": "Can I see the menu?", "exKo": "메뉴 좀 볼 수 있을까요?" },
+        { "id": "v2-03", "w": "receipt", "pos": "명사", "ko": "영수증", "ex": "Do you need a receipt?", "exKo": "영수증 필요하세요?" },
+        { "id": "v2-04", "w": "hot", "pos": "형용사", "ko": "뜨거운", "ex": "The soup is hot.", "exKo": "국이 뜨거워요." },
+        { "id": "v2-05", "w": "restroom", "pos": "명사", "ko": "화장실", "ex": "Where is the restroom?", "exKo": "화장실이 어디예요?" },
+        { "id": "v2-06", "w": "pay", "pos": "동사", "ko": "지불하다", "ex": "I'll pay by card.", "exKo": "카드로 결제할게요." }
+      ]
+    }
+  ]
+}
